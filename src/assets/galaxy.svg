@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+  <defs>
+    <radialGradient id="core">
+      <stop stop-color="white"/><stop offset=".15" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <path id="arm" d="M0 0C-20-45-121 17-44 57S161 50 186-31" fill="none" stroke="#7dd3fc" stroke-linecap="round" stroke-dasharray="1 6 2 4 1 9" stroke-width="2"/>
+  </defs>
+  <path stroke="#bae6fd" stroke-width="3" stroke-linecap="round" d="M68 61h0m54-31h0m281 53h0m-29 103h0M42 180h0m253 21h0m141-60h0M193 56h0"/>
+  <g transform="translate(240 120) rotate(-20) scale(1 .64)">
+    <ellipse rx="200" ry="125" fill="url(#core)"/>
+    <use href="#arm"/><use href="#arm" transform="rotate(180)"/>
+    <g opacity=".55" transform="scale(.84) rotate(12)">
+      <use href="#arm"/><use href="#arm" transform="rotate(180)"/>
+    </g>
+    <ellipse rx="45" ry="30" fill="url(#core)"/>
+  </g>
+</svg>
